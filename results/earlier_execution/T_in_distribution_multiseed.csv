@@ -1,0 +1,4 @@
+model,MAE_mean,MAE_sd,R2_mean,R2_sd,n_seeds,epochs_mean,train_s_mean,infer_s_mean
+SchNet-Zemb,0.0377,0.0055,0.5816,0.0825,3,59.0,101.3922,0.1291
+SchNet-chem,0.0379,0.0046,0.624,0.0291,3,57.0,98.2709,0.1303
+PaiNN-lite,0.0336,0.0056,0.7055,0.0645,3,46.3333,187.2571,0.2893

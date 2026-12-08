@@ -1,0 +1,7 @@
+quantity,value
+median within-group pairwise descriptor distance (SD units),2.1761
+median closest within-group pair (SD units),0.7151
+median distance between random structures (SD units),4.3939
+fraction of groups containing a pair closer than 0.1 SD,0.0
+median within-group relative-energy spread (eV/atom),0.1098
+"mean isomers per (element,size) group",18.8484

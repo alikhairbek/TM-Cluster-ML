@@ -1,0 +1,4 @@
+protocol,MAE_mean,MAE_sd,RMSE_mean,RMSE_sd,R2_mean,R2_sd,R2_within_mean,R2_within_sd,R2_between_mean,R2_between_sd,rho_within_mean,rho_within_sd,n_repeats
+"random 5-fold (isomer level, no leakage control)",0.023,0.0002,0.0367,0.0004,0.8835,0.0026,0.7387,0.0057,0.9607,0.0014,0.6683,0.0051,8.0
+"group-aware 5-fold ((element, size) groups)",0.0317,0.0007,0.0532,0.0018,0.7551,0.0168,0.728,0.0045,0.7696,0.0253,0.6723,0.0081,8.0
+inflation from omitting leakage control,-0.0087,,-0.0165,,0.1283,,0.0107,,0.1911,,-0.004,,

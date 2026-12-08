@@ -1,0 +1,21 @@
+unit,family,delta_R2_mean,delta_R2_within_mean,delta_R2_between_mean,delta_R2_sd
+n_val_electrons,composition,0.7285,1.1572,0.4998,0.0511
+Rg,gyration shape,0.4188,0.4042,0.4265,0.0281
+metal_Z,composition,0.4157,0.7754,0.2237,0.0129
+cn_mean,coordination,0.2207,0.3714,0.1403,0.0129
+q4,Steinhardt order,0.0995,0.1841,0.0543,0.0066
+magnetic_moment,electronic (QCD),0.0716,0.1064,0.0531,0.0042
+nn_mean,bond length,0.0704,0.1104,0.049,0.0092
+planarity,gyration shape,0.0667,0.1193,0.0386,0.0076
+q6,Steinhardt order,0.0528,0.1119,0.0213,0.0081
+nn_min,bond length,0.0498,0.0814,0.0329,0.0052
+n_atoms,size,0.031,0.0366,0.028,0.0084
+cn_std,coordination,0.0238,0.0387,0.0159,0.0041
+q8,Steinhardt order,0.0225,0.0501,0.0078,0.0032
+surface_frac,coordination,0.0089,0.0163,0.005,0.0037
+shape_anisotropy,gyration shape,0.0054,0.0118,0.002,0.0032
+nn_std,bond length,0.0043,0.0075,0.0026,0.001
+asphericity_gt,gyration shape,0.0029,0.0083,-0.0,0.0009
+cn_max,coordination,0.0028,0.0064,0.0009,0.0012
+acylindricity_gt,gyration shape,0.0027,0.0065,0.0006,0.001
+homo_lumo_gap,electronic (QCD),0.0008,0.007,-0.0026,0.0014

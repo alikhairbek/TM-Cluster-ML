@@ -1,0 +1,8 @@
+quantity,fraction
+element identified from geometry (9 classes; chance 0.111),0.7588
+periodic row identified (3d / 4d / 5d),0.8485
+periodic group identified (8 / 9 / 10),0.8781
+3d metals assigned to the 3d row,0.9858
+4d metals assigned to the 4d row,0.7843
+5d metals assigned to the 5d row,0.7226
+4d or 5d metals assigned to the other heavy row,0.2301

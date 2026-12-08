@@ -1,0 +1,17 @@
+{
+ "PaiNN-lite": {
+  "hidden": 64,
+  "n_inter": 3,
+  "lr": 0.0005
+ },
+ "SchNet-Zemb": {
+  "hidden": 128,
+  "n_inter": 4,
+  "lr": 0.0005
+ },
+ "SchNet-chem": {
+  "hidden": 128,
+  "n_inter": 3,
+  "lr": 0.0005
+ }
+}

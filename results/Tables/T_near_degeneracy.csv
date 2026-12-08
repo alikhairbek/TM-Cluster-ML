@@ -1,0 +1,11 @@
+quantity,value
+kT at 298.15 K (eV),0.02569
+isomers with relative energy exactly zero (group minima),477.0
+median gap between energy-adjacent isomers (eV per cluster),0.07864
+fraction of energy-adjacent isomer gaps below kT,0.23154
+fraction of non-minimum isomers within kT of their group minimum,0.00366
+fraction of groups whose second isomer lies within kT of the minimum,0.05895
+within-group isomer pairs,114686.0
+fraction of within-group pairs separated by less than kT,0.02043
+fraction of within-group pairs separated by less than 0.1 eV per cluster,0.07607
+median within-group pair separation (eV per cluster),0.76111

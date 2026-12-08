@@ -1,0 +1,10 @@
+model,stage,hardware,total_s,per_structure_ms
+descriptors,descriptor computation (15 features),CPU,243.7,27.21
+LightGBM + descriptors,"training (800 trees, full dataset)",CPU,1.57,0.1754
+LightGBM + descriptors,inference (full dataset),CPU,0.2743,0.03063
+SchNet-Zemb,"training (<= 120 epochs, early stopping)",GPU,104.5,11.67
+SchNet-Zemb,inference (held-out split),GPU,0.1259,0.09375
+SchNet-chem,"training (<= 120 epochs, early stopping)",GPU,88.1,9.839
+SchNet-chem,inference (held-out split),GPU,0.101,0.0752
+PaiNN-lite,"training (<= 120 epochs, early stopping)",GPU,117.0,13.068
+PaiNN-lite,inference (held-out split),GPU,0.1695,0.12621

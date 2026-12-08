@@ -1,0 +1,9 @@
+numpy
+pandas
+scipy>=1.15
+scikit-learn
+lightgbm
+ruptures
+matplotlib
+torch
+jupyter

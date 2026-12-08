@@ -1,0 +1,9 @@
+unit,family,delta_R2_mean,delta_R2_within_mean,delta_R2_between_mean,delta_R2_sd,retrain_without_R2_loss,retrain_without_R2_within_loss,retrain_without_R2_between_loss
+block: composition,block,1.2956,2.1249,0.8531,0.0771,0.0591,0.1605,0.005
+block: size,block,0.0306,0.039,0.0262,0.0097,0.0106,0.0046,0.0138
+block: electronic (QCD),block,0.0734,0.1166,0.0503,0.0078,0.0051,0.0315,-0.0089
+block: geometry (15 descriptors),block,0.6495,1.2628,0.3223,0.0236,0.3201,0.6819,0.1271
+block: gyration shape,block,0.3352,0.5391,0.2264,0.0285,,,
+block: coordination,block,0.2097,0.3801,0.1188,0.0119,,,
+block: bond length,block,0.1821,0.2982,0.1202,0.0153,,,
+block: Steinhardt order,block,0.2045,0.4055,0.0972,0.0097,,,

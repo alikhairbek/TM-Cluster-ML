@@ -1,0 +1,5 @@
+component,share_of_variance
+"within (element, size) groups",0.348
+"between (element, size) groups",0.652
+   of which between elements,0.1926
+   of which between sizes within an element,0.4595

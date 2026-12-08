@@ -1,0 +1,4 @@
+model,MAE_mean,RMSE_mean,R2_mean,n_repeats,MAE_sd,RMSE_sd,R2_sd,MAE_min,MAE_max
+per-element two-parameter fit a + b/N (no ML),0.0758,0.1052,0.993,1,,,,,
+"LightGBM, all features, group-aware CV",0.0546,0.1011,0.9935,8,0.0016,0.0034,0.0004,,
+"LightGBM, all features, leave-one-element-out (MAE range)",1.6305,,,9,,,,1.1344,2.1952
